@@ -1,0 +1,145 @@
+body {
+ background-color: Pink;
+ font-family: Arial, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+ max-width: 600px;
+ margin: auto;
+ background: pink;
+ padding: 20px;
+ border-radius: 10px;
+ box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+}
+h1 {
+ text-align: center;
+ color: darkblue;
+}
+p {
+ font-size: 18px;
+}
+a {
+ font-size: 18px;
+ text-decoration: none;
+ color: blue;
+}
+.button {
+ background: blue;
+ color: white;
+ padding: 12px 20px;
+ border-radius: 8px;
+ display: inline-block;
+ margin-top: 15px;
+ font-size: 18px;
+ text-align: center;
+.button:hover {
+ background: darkblue;
+ cursor: pointer;
+ transform: scale(1.05);
+ transition: 0.2s;
+nav {
+ text-align: center;
+ margin-bottom: 20px;
+}
+nav a {
+ margin: 0 15px;
+ font-size: 18px;
+ text-decoration: none;
+ color: white;
+ font-weight: bold;
+}
+nav a:hover {
+ color: black;
+  }
+  /* ------------------------
+   FOOTER
+------------------------ */
+footer {
+  background: #222;
+  color: white;
+  padding: 20px 0;
+  margin-top: 50px;
+  text-align: center;
+}
+
+footer .social-links {
+  margin-top: 10px;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+  margin: 0 8px;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* Responsive Footer */
+@media (max-width: 650px) {
+  footer .social-links {
+    display: block;
+    line-height: 2;
+  }
+nav a.active {
+  color: #ffcc00;  /* gold highlight for active section */
+  font-weight: bold;
+}
+/* Sections start hidden */
+section {
+  opacity: 0;
+  transform: translateY(50px); /* slide up effect */
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* When visible */
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ------------------------
+   BACK TO TOP BUTTON
+------------------------ */
+#backToTop {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  padding: 12px 18px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: none; /* hidden by default */
+  z-index: 1000;
+  transition: background 0.3s, transform 0.3s;
+}
+
+#backToTop:hover {
+  background: #0056b3;
+  transform: scale(1.1);
+}
+footer .social-links a {
+  color: #ffcc00;
+  font-size: 24px;
+  margin: 0 10px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+footer .social-links a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* Mobile stacking */
+@media (max-width: 650px) {
+  footer .social-links a {
+    display: inline-block;
+    margin: 10px 8px;
+  }
+}
